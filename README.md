@@ -25,7 +25,6 @@ This project detects unusual energy consumption patterns in household electricit
 
 ```bash
 git clone https://github.com/Shadabkhan2004/Household-Energy-Anomaly-Detection.git
-cd household_energy_anomaly
 
 ```
 
