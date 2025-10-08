@@ -5,7 +5,7 @@ This project detects unusual energy consumption patterns in household electricit
 ## Project Overview
 
 - **Objective:** Identify anomalies in energy usage to help households or utilities detect unusual consumption patterns (e.g., faulty appliances or abnormal behavior).  
-- **Dataset:** UCI Household Power Consumption or similar smart meter datasets.  
+- **Dataset:** UCI Household Power Consumption.
 - **Method:** 
   - LSTM autoencoder trained on hourly energy consumption sequences  
   - Reconstruction error used to flag anomalies  
