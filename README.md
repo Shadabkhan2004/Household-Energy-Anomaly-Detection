@@ -30,8 +30,10 @@ git clone https://github.com/Shadabkhan2004/Household-Energy-Anomaly-Detection.g
 
 ## Install Dependencies
 
+```bash
 pip install -r requirements.txt
 
+```
 
 ## Run
 
